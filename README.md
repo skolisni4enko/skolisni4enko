@@ -35,12 +35,12 @@ Backend-focused engineer with a passion for building robust and scalable systems
 
 ## 🌟 Featured Project
 
-### 📄 [Single Page Digital Resume](https://github.com/unsub/single-page-digital-resume)
+### 📄 [Single Page Digital Resume](https://github.com/skolisni4enko/single-page-digital-resume.git)
 *A Laravel-based digital resume website.*
 
 - 🛠 **Tech:** ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 - 🎯 **Goal:** Professional practice in CI/CD pipelines and automated deployment on shared hosting environments.
-- 🔗 **Repo:** [github.com/unsub/single-page-digital-resume](https://github.com/unsub/single-page-digital-resume)
+- 🔗 **Repo:** [github.com/skolisni4enko/single-page-digital-resume.git](https://github.com/skolisni4enko/single-page-digital-resume.git)
 
 ---
 
