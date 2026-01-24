@@ -18,7 +18,7 @@ Backend-focused engineer with a passion for building robust and scalable systems
 | **Languages** | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
 | **Frameworks** | ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Yii2](https://img.shields.io/badge/Yii2-0081C4?style=flat-square&logo=yii&logoColor=white) |
 | **Databases** | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white) |
-| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) |
+| **DevOps & Tools** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 | **Others** | ![REST API](https://img.shields.io/badge/REST_API-000000?style=flat-square&logo=google-cloud&logoColor=white) |
 
 ---
@@ -33,23 +33,16 @@ Backend-focused engineer with a passion for building robust and scalable systems
 
 ---
 
-[//]: # (## Featured Project)
+## 🌟 Featured Project
 
-[//]: # ()
-[//]: # (### Single Page Digital Resume)
+### 📄 [Single Page Digital Resume](https://github.com/unsub/single-page-digital-resume)
+*A Laravel-based digital resume website.*
 
-[//]: # (Laravel-based resume website.)
+- 🛠 **Tech:** ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+- 🎯 **Goal:** Professional practice in CI/CD pipelines and automated deployment on shared hosting environments.
+- 🔗 **Repo:** [github.com/unsub/single-page-digital-resume](https://github.com/unsub/single-page-digital-resume)
 
-[//]: # ()
-[//]: # (**Tech:** Laravel, Blade, Tailwind &#40;CDN&#41;  )
-
-[//]: # (**Purpose:** learning CI/CD and deployment on shared hosting)
-
-[//]: # ()
-[//]: # (Repo: https://github.com/unsub/single-page-digital-resume)
-
-[//]: # ()
-[//]: # (---)
+---
 
 ## 📞 Contacts
 
