@@ -1,6 +1,6 @@
 # 🚀 Serhii Kolisnichenko
 
-### **Backend Engineer (PHP / Laravel)**
+### **Backend Engineer (PHP / Laravel / Yii2)**
 
 ---
 
